@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "thelastnecromancer",
+  "version": "${version}",
+  "name": "The Last Necromancer",
+  "description": "A complete dark fantasy necromancer RPG mod for Minecraft.",
+  "authors": ["mehmanam"],
+  "contact": {},
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.lastnecromancer.LastNecromancer"
+    ],
+    "client": [
+      "com.lastnecromancer.client.LastNecromancerClient"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {},
+  "custom": {
+    "modmenu": {
+      "tabs": []
+    }
+  }
+}

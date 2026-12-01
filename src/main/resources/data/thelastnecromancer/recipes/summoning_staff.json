@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSS",
+    "SBS",
+    "SSS"
+  ],
+  "key": {
+    "S": { "item": "thelastnecromancer:soul_shard" },
+    "B": { "item": "minecraft:bone_block" }
+  },
+  "result": { "item": "thelastnecromancer:summoning_staff", "count": 1 }
+}

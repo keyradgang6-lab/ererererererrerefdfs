@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+issueTrackerURL="https://github.com/mehmanam/thelastnecromancer/issues"
+license="All Rights Reserved"
+
+[[mods]]
+modId="thelastnecromancer"
+version="${version}"
+displayName="The Last Necromancer"
+description='''
+A complete dark fantasy necromancer RPG mod for Minecraft. Become the Last Necromancer, raise undead armies, master dark magic, and seek revenge against the Order of Dawn.
+'''
+authors="mehmanam"
+displayURL="https://github.com/mehmanam/thelastnecromancer"
+logoFile=""
+
+[[dependencies.thelastnecromancer]]
+modId="neoforge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.thelastnecromancer]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,)"
+ordering="NONE"
+side="BOTH"
